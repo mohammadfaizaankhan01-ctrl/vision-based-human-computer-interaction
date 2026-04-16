@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Gesture OS",
+  "description": "Web-based gesture recognition system controlling a virtual mouse and keyboard.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
